@@ -1,0 +1,29 @@
+package com.harris.lab1;
+
+// Name: Harris Jima | Student ID: 54824 | Lab: 1
+
+import android.content.Intent;
+import android.os.Bundle;
+import android.view.View;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+    }
+
+    public void openHelloWorld(View view) {
+        startActivity(new Intent(this, HelloWorldActivity.class));
+    }
+
+    public void openIntroduceYourself(View view) {
+        startActivity(new Intent(this, IntroduceYourselfActivity.class));
+    }
+
+    public void openGuessingGame(View view) {
+        startActivity(new Intent(this, GuessingGameActivity.class));
+    }
+}

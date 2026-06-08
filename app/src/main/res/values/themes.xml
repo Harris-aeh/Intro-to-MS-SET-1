@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Use AppCompat theme — requires no extra colour attributes -->
+    <style name="Theme.Lab1" parent="Theme.AppCompat.Light.NoActionBar">
+    </style>
+</resources>
